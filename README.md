@@ -36,11 +36,17 @@ I'm part of Quantum Wings, a quantum education group that runs Mandarin-first ou
 </tr>
 </table>
 
+#### Private work
+
+Code stays private for licensed data, competition rules or partner terms. Happy to walk through it.
+
+- **ADIA Lab Structural Break Challenge**: detecting regime breaks in a live stream of time series, scored online with no second look at the data. Rank 64 of 1,217 on the live leaderboard. Found that the breaks are weak dispersion changes hidden in the tails, built AR-residual streams and per-series calibration around that, and logged all forty experiments with measured gains, including the ones that failed.
+- **Quantum Contagion**: quantum-classical systemic-risk engine benchmarked on 10 real crises from 2007 to 2025. Classical networks give who gets hit and in what order; amplitude estimation is used only for the rare many-fail-at-once tail, where it has a proven advantage. 78 acceptance tests on the engine, 126 on the supervisory console.
+- **BunkerGuard AI**: maritime fraud intelligence for Singapore bunkering. A six-stage pipeline with 26 anomaly rules tied to regulatory citations, a deterministic risk verdict, an LLM summary for the chief engineer and a hash-chained evidence report. [Live](https://bunkerguard-ai.vercel.app)
+
 #### More
 
-- **Quantum Contagion**: quantum-classical systemic-risk engine. After a market shock: who gets hit, in what order, how bad the tail gets, and where to hedge. Amplitude estimation sits only where it has a proven advantage.
 - **QAE for financial risk**: teaching module on quantum amplitude estimation for portfolio tail risk, run at Qiskit Fall Fest 2026, Monash University Malaysia.
-- **BunkerGuard AI**: maritime intelligence that checks bunker delivery notes, flags anomalies and produces auditable evidence. [Live](https://bunkerguard-ai.vercel.app)
 - **[KongsiGo](https://github.com/Scarce01/tng_group_wallet)**: shared-wallet engine built for the Touch 'n Go eWallet hackathon.
 
 #### Tools
