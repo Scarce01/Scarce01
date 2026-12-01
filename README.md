@@ -9,7 +9,7 @@ I'm part of Quantum Wings, a quantum education group that runs Mandarin-first ou
 | Project | What it is |
 |---|---|
 | **Joint-Tail** · [site](https://adb-quantum-challenge.vercel.app) · [repo](https://github.com/CL0908/adb-quantum-challenge) | ADB Quantum Innovation Challenge, with Tan Chun Loong. Prices how often the Kyrgyz Republic and Tajikistan disaster bonds fail together: an exact tensor-network engine, a learned rare-event sampler (RDPO), and the hardware speed-up a quantum stage would need to beat it. |
-| **Quantum Contagion** · [repo](https://github.com/Scarce01/quantum_contagion) · [console](https://scarce01.github.io) | Quantum-classical systemic-risk engine. After a market shock: who gets hit, in what order, how bad the tail gets, and where to hedge. Quantum amplitude estimation sits only where it has a proven advantage; every module reports its measured result. |
+| **Quantum Contagion** | Quantum-classical systemic-risk engine. After a market shock: who gets hit, in what order, how bad the tail gets, and where to hedge. Quantum amplitude estimation sits only where it has a proven advantage; every module reports its measured result. |
 | **QAE for financial risk** | Teaching module on quantum amplitude estimation for portfolio tail risk, run at Qiskit Fall Fest 2026, Monash University Malaysia. |
 | **[VQE tutorial](https://github.com/Scarce01/VQE-TUTORIAL)** | Ground-state energy of H2, from the molecular Hamiltonian through the Jordan-Wigner mapping to the variational loop. |
 
