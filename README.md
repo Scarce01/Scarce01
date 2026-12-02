@@ -19,9 +19,9 @@ I work part-time as an AI & ML engineer at Huntier. Outside work I build BunkerG
 **Joint-Tail** · [site](https://adb-quantum-challenge.vercel.app) · [repo](https://github.com/CL0908/adb-quantum-challenge)<br>ADB Quantum Innovation Challenge, with Tan Chun Loong. Both Central Asian disaster bonds exhausted together: about 1 in 31,600. A quantum stage would need hardware 1.4×10⁶ to 1.7×10⁸ times faster to win.
 </td>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/qcontagion-dark.jpg"><img src="assets/qcontagion-light.jpg" width="100%" alt="Drawing: a shock spreading through a network of Southeast Asian markets"></picture>
+<a href="https://scarce01.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/qcontagion-dark.jpg"><img src="assets/qcontagion-light.jpg" width="100%" alt="Drawing: a shock spreading through a network of Southeast Asian markets"></picture></a>
 
-**QContagion** · SEA Quantathon 2026, Vietnam · private<br>Honorable Mention, top 8, as one of six Malaysian representatives. A Hawkes contagion model for ASEAN markets; three quantum parts were each benchmarked against a classical baseline, and the Hawkes core won.
+**QContagion** · [live demo](https://scarce01.github.io) · SEA Quantathon 2026, Vietnam<br>Honorable Mention, top 8, as one of six Malaysian representatives. A Hawkes contagion model for ASEAN markets; three quantum parts were each benchmarked against a classical baseline, and the Hawkes core won. The demo runs on synthetic data; the engine code is private.
 </td>
 </tr>
 <tr>
