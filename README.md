@@ -81,4 +81,4 @@ The code is private because of licensed data, competition rules or partner terms
   <img alt="A snake crossing the contribution grid" src="https://raw.githubusercontent.com/Scarce01/Scarce01/output/snake-light.svg">
 </picture>
 
-[LinkedIn](https://www.linkedin.com/in/xuziyu126/)
+[Portfolio](https://xuziyuportfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/xuziyu126/)
