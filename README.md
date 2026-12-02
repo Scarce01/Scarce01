@@ -43,9 +43,9 @@ I work part-time as an AI engineer at Huntier. Outside work I build BunkerGuard 
 **VQE tutorial** · [repo](https://github.com/Scarce01/VQE-TUTORIAL)<br>The H₂ ground state in Qiskit, step by step: Hamiltonian, Jordan–Wigner mapping, variational loop, then a check against the exact energy.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Scarce01/flood_rescue_robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flood-dark.jpg"><img src="assets/flood-light.jpg" width="100%" alt="Drawing: a twin-hull rescue boat carrying a buoyancy aid"></picture></a>
+<a href="https://github.com/Scarce01/flood_rescue_robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flood-dark.webp"><img src="assets/flood-light.webp" width="100%" alt="Line drawing of the flood rescue boat turning slowly, rendered from its SolidWorks model"></picture></a>
 
-**Flood rescue robot** · [repo](https://github.com/Scarce01/flood_rescue_robot)<br>Twin-hull autonomous boat that finds stranded people, drops a buoyancy aid and reports their position.
+**Flood rescue robot** · [repo](https://github.com/Scarce01/flood_rescue_robot)<br>U-shaped twin-hull autonomous boat, drawn from my SolidWorks model. It finds stranded people, drops a buoyancy aid and reports their position.
 </td>
 </tr>
 <tr>
