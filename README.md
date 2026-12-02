@@ -19,16 +19,28 @@ I work part-time as an AI engineer at Huntier. Outside work I build BunkerGuard 
 **Joint-Tail** · [site](https://adb-quantum-challenge.vercel.app) · [repo](https://github.com/CL0908/adb-quantum-challenge)<br>ADB Quantum Innovation Challenge, with Tan Chun Loong. Both Central Asian disaster bonds exhausted together: about 1 in 31,600. A quantum stage would need hardware 1.4×10⁶ to 1.7×10⁸ times faster to win.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Scarce01/VQE-TUTORIAL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vqe-dark.jpg"><img src="assets/vqe-light.jpg" width="100%" alt="Drawing: an H₂ molecule, a two-qubit circuit and an energy curve settling to its minimum"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/qcontagion-dark.jpg"><img src="assets/qcontagion-light.jpg" width="100%" alt="Drawing: a shock spreading through a network of Southeast Asian markets"></picture>
 
-**VQE tutorial** · [repo](https://github.com/Scarce01/VQE-TUTORIAL)<br>The H₂ ground state in Qiskit, step by step: Hamiltonian, Jordan–Wigner mapping, variational loop, then a check against the exact energy.
+**QContagion** · SEA Quantathon 2026, Vietnam · private<br>Honorable Mention, top 8, as one of six Malaysian representatives. A Hawkes contagion model for ASEAN markets; three quantum parts were each benchmarked against a classical baseline, and the Hawkes core won.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://bunkerguard-ai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bunkerguard-dark.jpg"><img src="assets/bunkerguard-light.jpg" width="100%" alt="Drawing: a bunker barge fuelling a ship, with the flow meter compared against the delivery note"></picture></a>
+
+**BunkerGuard AI** · [site](https://bunkerguard-ai.vercel.app) · private<br>SuperAI NEXT 2026, Singapore: one of five winning teams. Checks bunker delivery notes against mass-flow-meter data to catch fuel fraud, with a six-stage agent pipeline and blockchain-notarised records.
+</td>
+<td width="50%" valign="top">
 <a href="https://qu3ee-chainlink-proof.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/qu3ee-dark.jpg"><img src="assets/qu3ee-light.jpg" width="100%" alt="Drawing: an intruder touches a decoy wallet and three exchange vaults lock at once"></picture></a>
 
-**Qu3ee** · [proof page](https://qu3ee-chainlink-proof.vercel.app)<br>TOKEN2049 Origins Hackathon, Chainlink CRE track. Touching a decoy wallet triggers a workflow that freezes every exchange vault on chain.
+**Qu3ee** · [proof page](https://qu3ee-chainlink-proof.vercel.app)<br>TOKEN2049 Origins Hackathon, Chainlink CRE track, team of five. A touched decoy wallet freezes the exchange vaults on chain in about 10 s; the evidence trail traces one address to all 51 FBI-listed Bybit wallets.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Scarce01/VQE-TUTORIAL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/vqe-dark.jpg"><img src="assets/vqe-light.jpg" width="100%" alt="Drawing: an H₂ molecule, a two-qubit circuit and an energy curve settling to its minimum"></picture></a>
+
+**VQE tutorial** · [repo](https://github.com/Scarce01/VQE-TUTORIAL)<br>The H₂ ground state in Qiskit, step by step: Hamiltonian, Jordan–Wigner mapping, variational loop, then a check against the exact energy.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Scarce01/flood_rescue_robot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flood-dark.jpg"><img src="assets/flood-light.jpg" width="100%" alt="Drawing: a twin-hull rescue boat carrying a buoyancy aid"></picture></a>
@@ -45,18 +57,13 @@ I work part-time as an AI engineer at Huntier. Outside work I build BunkerGuard 
 </tr>
 </table>
 
-### Private work
+### More private work
 
 The code is private because of licensed data, competition rules or partner terms. I can walk through any of it.
 
-- **QContagion.** Contagion model for ASEAN and global markets on a multivariate Hawkes core, and three quantum components tested in place of classical ones (QAE, a density-matrix entropy index, QAOA community detection). Each was benchmarked against a classical baseline across 10 crises from 2007 to 2025; the final model kept the classical Hawkes core, which the benchmark favoured.
 - **ADIA Lab Structural Break Challenge.** Online detection of regime breaks in streaming time series. The breaks turned out to be weak changes in dispersion that show in the tails, so the model works on AR residuals with per-series calibration. Rank 64 of 1,217 on the live leaderboard; 40 experiments logged, failed ones included.
-- **BunkerGuard AI.** Fuel verification for ship bunkering that flags mismatches between Bunker Delivery Notes and mass-flow-meter data. A six-stage agent pipeline, a 3D digital twin of the operation and blockchain-notarised records. [site](https://bunkerguard-ai.vercel.app)
-
-### Recognition
-
-- SuperAI NEXT 2026, Singapore: one of 5 winning teams (BunkerGuard AI)
-- SEA Quantathon 2026, Vietnam: Honorable Mention, top 8 (QContagion)
+- **Aurelius.** An XAU/USD trading system: a three-tier reinforcement-learning hierarchy (SAC for direction, PPO for tactics, an execution agent; 380K parameters, under 10 ms inference), a seven-state HSMM regime detector and a FinBERT news ensemble.
+- **MCP server for MetaTrader 5.** Over 60 tools that let an LLM agent run multi-timeframe analysis and order-flow checks and manage live positions, with three tiers of persistent memory.
 
 ### Tools
 
