@@ -7,7 +7,7 @@
 
 Mechanical Engineering at Universiti Malaya, Dean's List. I work on rare-event risk: the joint failures that plain Monte Carlo almost never samples, and the systems that have to price or survive them. I use quantum methods where they can be tested against a classical baseline, and classical ones everywhere else.
 
-I work part-time as an AI engineer at Huntier. Outside work I build BunkerGuard AI and run operations for Quantum Wings (量子之翼), a quantum literacy group for schools and universities. I have taught VQE and QSVM in Qiskit at IBM Qiskit Fall Fest in Singapore, run with the NUS, NTU and SMU quantum clubs, and co-presented a quantum finance session at Qiskit Fall Fest Malaysia.
+I work part-time as an AI & ML engineer at Huntier. Outside work I build BunkerGuard AI and run operations for Quantum Wings (量子之翼), a quantum literacy group for schools and universities. I have taught VQE and QSVM in Qiskit at IBM Qiskit Fall Fest in Singapore, run with the NUS, NTU and SMU quantum clubs, and co-presented a quantum finance session at Qiskit Fall Fest Malaysia.
 
 ### Selected work
 
