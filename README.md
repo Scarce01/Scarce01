@@ -36,6 +36,13 @@ I work part-time as an AI engineer at Huntier. Outside work I build BunkerGuard 
 **Flood rescue robot** · [repo](https://github.com/Scarce01/flood_rescue_robot)<br>Twin-hull autonomous boat that finds stranded people, drops a buoyancy aid and reports their position.
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fs-car-dark.webp"><img src="assets/fs-car-light.webp" width="100%" alt="Line drawing of the UM Racing Formula Student car turning slowly; the body panels are traced in amber"></picture>
+
+**UM Racing, Formula Student Malaysia 2026** · champion team<br>As head of body panel I led the body geometry, its CFD validation and the carbon fibre and fibreglass layup, and coordinated packaging with the chassis and electrical teams. Body panels in amber.
+</td>
+</tr>
 </table>
 
 ### Private work
@@ -50,7 +57,6 @@ The code is private because of licensed data, competition rules or partner terms
 
 - SuperAI NEXT 2026, Singapore: one of 5 winning teams (BunkerGuard AI)
 - SEA Quantathon 2026, Vietnam: Honorable Mention, top 8 (QContagion)
-- Formula Student Malaysia 2026: champion (UM Racing, head of body panel)
 
 ### Tools
 
