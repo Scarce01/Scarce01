@@ -28,7 +28,7 @@ I work part-time as an AI engineer at Huntier. Outside work I build BunkerGuard 
 <td width="50%" valign="top">
 <a href="https://bunkerguard-ai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bunkerguard-dark.jpg"><img src="assets/bunkerguard-light.jpg" width="100%" alt="Drawing: a bunker barge fuelling a ship, with the flow meter compared against the delivery note"></picture></a>
 
-**BunkerGuard AI** · [site](https://bunkerguard-ai.vercel.app) · private<br>SuperAI NEXT 2026, Singapore: one of five winning teams. Checks bunker delivery notes against mass-flow-meter data to catch fuel fraud, with a six-stage agent pipeline and blockchain-notarised records.
+**BunkerGuard AI** · [site](https://bunkerguard-ai.vercel.app) · private<br>SuperAI NEXT 2026, Singapore: one of five winning teams. Checks bunker delivery notes against mass-flow-meter data and flags discrepancies, with a six-stage agent pipeline and blockchain-notarised records.
 </td>
 <td width="50%" valign="top">
 <a href="https://qu3ee-chainlink-proof.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/qu3ee-dark.jpg"><img src="assets/qu3ee-light.jpg" width="100%" alt="Drawing: an intruder touches a decoy wallet and three exchange vaults lock at once"></picture></a>
@@ -62,7 +62,7 @@ I work part-time as an AI engineer at Huntier. Outside work I build BunkerGuard 
 The code is private because of licensed data, competition rules or partner terms. I can walk through any of it.
 
 - **ADIA Lab Structural Break Challenge.** Online detection of regime breaks in streaming time series. The breaks turned out to be weak changes in dispersion that show in the tails, so the model works on AR residuals with per-series calibration. Rank 64 of 1,217 on the live leaderboard; 40 experiments logged, failed ones included.
-- **Aurelius.** An XAU/USD trading system: a three-tier reinforcement-learning hierarchy (SAC for direction, PPO for tactics, an execution agent; 380K parameters, under 10 ms inference), a seven-state HSMM regime detector and a FinBERT news ensemble.
+- **Aurelius.** An XAU/USD trading system, run on a demo account: a three-tier reinforcement-learning hierarchy (SAC for direction, PPO for tactics, an execution agent; 380K parameters, under 10 ms inference), a seven-state HSMM regime detector and a FinBERT news ensemble.
 - **MCP server for MetaTrader 5.** Over 60 tools that let an LLM agent run multi-timeframe analysis and order-flow checks and manage live positions, with three tiers of persistent memory.
 
 ### Tools
